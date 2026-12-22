@@ -1,0 +1,11 @@
+build/
+.gradle/
+.kotlin/
+.idea/
+local.properties
+*.apk
+*.jks
+# signing keys and the optional second edition stay local
+signing/
+private-flavor.properties
+app/src/privat/
